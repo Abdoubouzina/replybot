@@ -77,10 +77,3 @@ async function sendReply(recipientId, message) {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Bot running on port ${PORT}`));
-```
-
-Save with **Ctrl+S**, then run these commands in the terminal:
-```
-git add .
-git commit -m "add messenger reply functionality"
-git push
