@@ -1,0 +1,26 @@
+{
+  "name": "replybot",
+  "version": "1.0.0",
+  "description": "reply bot for comments and messages for  all meta",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Abdoubouzina/replybot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Abdoubouzina/replybot/issues"
+  },
+  "homepage": "https://github.com/Abdoubouzina/replybot#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.80.0",
+    "axios": "^1.13.6",
+    "express": "^5.2.1"
+  }
+}
